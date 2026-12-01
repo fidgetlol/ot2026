@@ -17,4 +17,8 @@
 - Criminal forfeiture strips offenders of the means of repeating their crimes and deters others. It has historically been used to combat customs fraud, the slave trade, or piracy. Alaska law works the same way. If you transport alcohol with your plane, Alaska takes your plane to prevent you from doing it again. It is the considered determination of the Alaska legislature that forfeiture of a criminal's plane is the best way to combat transportation of alcohol.
 
 * Khaya v Cook County // https://www.scotusblog.com/cases/viramontes-v-cook-county/
-- Consolidated with Grant v Higgins
+- previously Viramontes v Cook County; Consolidated with Grant v Higgins
+- Cook County passed an assault weapons ban in 1993. The law bans all assault weapons (large magazine, pistol grip, forward grip, folding/telescoping stock, shrouded barrel, grenade launcher (naturally)). The law then names examples including the ar-15 and ak47. Viramontes wants to own an ar-15. Khaya wants to own an ak47. They went to district court to challenge the law under the 2nd amendment. The district court ruled in favor of the county based on circuit precedent. The circuit court affirmed finding that petitioners failed to show that rifles are arms(?). Now petitioners appeal to SCOTUS
+- Grant v Higgins was the same but in Connecticut (Ronell Higgins is the Comssioner of the Connecticut Dept. of Emergency Services and Public Protection). The district court found that the ar-15 are not in common use for self-defense. ar-15s are new and dangerous so the state can regulate them in line with historical tradition. The 2nd circuit assumed without deciding that ar-15s are arms(?). The 2nd circuit then decided that they are dangerous and unusual. Now Grant appeals to SCOTUS.
+** Do the 2nd and 14th amendments protect the right to own an ar-15 or similar rifle?
+- yes :^)
